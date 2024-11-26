@@ -2,6 +2,9 @@
 
 Este é um sistema simples de gestão de biblioteca, desenvolvido em Python. Ele permite o gerenciamento de leitores, livros, funcionários e empréstimos, além de gerar relatórios mensais sobre a atividade da biblioteca.
 
+![Biblioteca](https://th.bing.com/th/id/R.6bfe6615f3db60645ba691a0e2ad1b88?rik=O0Cc0FG48QfQpw&pid=ImgRaw&r=0)
+
+
 ## Funcionalidades
 
 - **Gerenciamento de Leitores**: Adicionar, consultar, atualizar, deletar e listar leitores.
