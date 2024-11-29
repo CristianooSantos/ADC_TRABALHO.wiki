@@ -46,4 +46,11 @@ criar_dados_teste()
 
 Isso criará livros, leitores e funcionários fictícios para simular o funcionamento do sistema.
 
+## Relatórios
 
+O sistema gera relatórios sobre várias atividades da biblioteca, como:
+
+- **Relatório Mensal**: Detalha o número de livros, leitores e empréstimos no mês, além de destacar o livro mais popular.
+- **Relatório de Livros Mais Emprestados**: Mostra quais livros foram mais solicitados durante o período.
+
+---
