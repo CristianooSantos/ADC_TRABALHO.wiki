@@ -1,3 +1,5 @@
+![Biblioteca](https://th.bing.com/th/id/R.6bfe6615f3db60645ba691a0e2ad1b88?rik=O0Cc0FG48QfQpw&pid=ImgRaw&r=0)
+
 #### Métodos Principais:
 - `salvar()`: Registra um novo empréstimo.
 - `deletar()`: Remove um empréstimo.
