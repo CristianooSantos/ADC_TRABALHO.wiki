@@ -22,7 +22,7 @@ O sistema é composto por vários módulos, cada um responsável por uma parte d
 - **Funcionário**: Gerencia os funcionários da biblioteca e suas atividades.
 - **Empréstimo**: Gerencia os empréstimos de livros pelos leitores.
 
-## Módulos e Classes ([Ir para Métodos e Classes](Métodos-e-Classes.md))
+## Módulos e Classes ([Ir para Métodos-e-Classes](Módulos-e-Classes))
 
 Os **módulos** e **classes** são conceitos fundamentais em programação orientada a objetos, sendo utilizados para organizar e estruturar o código de forma modular e reutilizável.
 
